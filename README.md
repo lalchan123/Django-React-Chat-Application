@@ -71,7 +71,7 @@ Open your terminal (or command prompt), and then run the following commands.
 - Clone the project
 
     ```bash
-      git clone https://github.com/Shivakumar1V/Django-React-Chat-Application
+      git clone https://github.com/lalchan123/Django-React-Chat-Application.git
     ```
 
 ### Run the Backend
